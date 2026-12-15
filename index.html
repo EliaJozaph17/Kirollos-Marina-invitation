@@ -1,0 +1,1071 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light only" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Kirollos &amp; Marina — Engagement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #e1d3c8;
+        --bL: #000;
+        --card: #4d161c;
+        --ink: #5a6433;
+        --muted: #7d7a4a;
+        --olive: #e1d3c8;
+        --olive-d: #566030;
+        --line: #dccb9f;
+        --on: #faf4e6;
+        --gold1: #f3d98b;
+        --gold2: #c9a043;
+        --gold3: #8f6b1c;
+        --env: #e1d3c8;
+        --env2: #4d161c;
+        --pat: #6b7440;
+        --pop: 0.14;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: light;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Jost", system-ui, sans-serif;
+        font-weight: 300;
+        text-align: center;
+        line-height: 1.7;
+      }
+      .pat {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        opacity: var(--pop);
+      }
+      .wrap {
+        position: relative;
+        z-index: 1;
+        max-width: 520px;
+        margin: 0 auto;
+        padding: 16px 18px 44px;
+      }
+      .hero {
+        padding: 56px 8px 40px;
+        border-bottom: 1px solid var(--card);
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        font-size: 12px;
+        /* margin-top: 100px; */
+        color: var(--card);
+      }
+      h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 400;
+        font-size: 62px;
+        line-height: 1.05;
+        margin: 18px 0 10px;
+        color: var(--env2);
+      }
+      h1 em {
+        display: block;
+        font-size: 30px;
+        color: var(--gold2);
+        margin: 4px 0;
+      }
+      .quote {
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: 21px;
+        color: var(--card);
+        margin: 22px 6px 0;
+      }
+      .lead {
+        font-size: 16px;
+        margin-top: 10px;
+        color: #4d161c;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--bg);
+        border-radius: 20px;
+        padding: 26px 18px;
+        margin-top: 40px;
+        box-shadow: 0px 7px 40px rgba(29, 28, 27, 0.989);
+      }
+      .car {
+        /* background: var(--card); */
+        border-bottom: 1px solid var(--card);
+        border-radius: 0px;
+        padding: 26px 18px 57px 18px;
+        margin-top: 20px;
+        /* box-shadow: 0px 10px 20px rgba(29, 28, 27, 0.989); */
+      }
+      h2 {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: 28px;
+        margin: 0 0 6px;
+        color: var(--card);
+      }
+      .place {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: 28px;
+        margin: 0 0 6px;
+        color: var(--bg);
+      }
+      .big {
+        font-size: 21px;
+        font-weight: 400;
+        color: #4d161c;
+      }
+      .big2 {
+        font-size: 21px;
+        font-weight: 400;
+        color: #e1d3c8;
+      }
+      .sm {
+        color: #4d161c;
+        font-size: 15px;
+      }
+      .sm2 {
+        color: #e1d3c8;
+        font-size: 15px;
+      }
+      .cd {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: 16px;
+      }
+      .cd div {
+        flex: 1;
+        box-shadow: 0px 5px 30px #4d161c6d;
+        max-width: 78px;
+        background: var(--card);
+        border: 1px solid var(--bg);
+        border-radius: 14px;
+        padding: 10px 0;
+      }
+      .cd b {
+        display: block;
+        font-family: "Cormorant Garamond", serif;
+        font-size: 30px;
+        font-weight: 600;
+        color: var(--bg);
+      }
+      .cd i {
+        font-style: normal;
+        font-size: 11px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--bg);
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 13px 30px;
+        border-radius: 999px;
+        background: var(--olive);
+        color: var(--card);
+        text-decoration: none;
+        font:
+          500 14px "Jost",
+          sans-serif;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      .btn.alt {
+        background: transparent;
+        color: #e1d3c8;
+        border: 1px solid var(--olive);
+        padding: 10px 22px;
+        font-size: 12px;
+        margin-top: 10px;
+      }
+      footer {
+        margin-top: 34px;
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: 20px;
+        color: var(--card);
+      }
+      /* envelope */
+
+      /* envelope */
+
+      #intro {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+
+        background-image: url("https://images.unsplash.com/photo-1706192048459-77c9fc948ec5?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+
+        background-position: bottom;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        transition:
+          opacity 0.9s ease,
+          visibility 0.9s;
+      }
+
+      .admin-tools {
+        margin: 0 auto 18px;
+        display: grid;
+        gap: 10px;
+        justify-items: center;
+      }
+      .admin-login {
+        width: 100%;
+        max-width: 360px;
+        display: grid;
+        gap: 9px;
+      }
+      .admin-login[hidden],
+      .admin-session[hidden],
+      .admin-tools [hidden] {
+        display: none !important;
+      }
+      .admin-session {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .admin-label {
+        color: var(--gold1);
+        font-size: 13px;
+        letter-spacing: 1px;
+      }
+      .admin-actions {
+        display: flex;
+        justify-content: flex-end;
+        gap: 8px;
+        margin-top: 12px;
+      }
+      .admin-actions button {
+        border: 1px solid var(--gold2);
+        border-radius: 18px;
+        padding: 5px 12px;
+        background: transparent;
+        color: var(--gold1);
+        font: inherit;
+        font-size: 12px;
+        cursor: pointer;
+      }
+      .admin-actions .delete-wish {
+        border-color: #d78b8b;
+        color: #ffd6d6;
+      }
+      @media (max-width: 600px) {
+        #intro {
+          background-position: bottom;
+          background-size: auto 100%;
+          background-color: #4d161c;
+        }
+      }
+
+      #intro.gone {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .env {
+        position: relative;
+        width: min(84vw, 340px);
+        aspect-ratio: 3/2;
+        perspective: 1000px;
+        filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.879));
+      }
+
+      /* خلفية الظرف */
+      .back {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          135deg,
+          #3a11153b,
+          #3a111549 60%,
+          #35101638
+        );
+        border: 1px solid var(--bg);
+        border-radius: 6px;
+        box-shadow: 0 10px 52px #000000cb;
+      }
+
+      /* الباب الشمال */
+      .left-door {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(110deg, #4d161c38, #670208);
+        clip-path: polygon(0 0, 50% 50%, 0 100%);
+        transform-origin: left center;
+        transition: transform 1s ease;
+        z-index: 2;
+        backface-visibility: hidden;
+      }
+
+      /* الباب اليمين */
+      .right-door {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(250deg, #4d161c40, #670208);
+        clip-path: polygon(100% 0, 50% 50%, 100% 100%);
+        transform-origin: right center;
+        transition: transform 1s ease;
+        z-index: 2;
+        backface-visibility: hidden;
+      }
+
+      /* فتح البابين */
+      .env.open .left-door {
+        transform: rotateY(-115deg);
+      }
+
+      .env.open .right-door {
+        transform: rotateY(115deg);
+      }
+
+      /* الختم الذهبي */
+      .gold {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 58px;
+        height: 58px;
+        margin: -29px 0 0 -29px;
+        border-radius: 50%;
+        border: 1px solid var(--bg);
+        cursor: pointer;
+        z-index: 5;
+        background: radial-gradient(
+          circle at 35% 30%,
+          #e1d3c8,
+          #e1d3c8a6 60%,
+          #e1d3c89b
+        );
+        box-shadow: 0 3px 8px rgba(80, 55, 10, 0.45);
+        color: #5c4210;
+        font:
+          600 17px "Cormorant Garamond",
+          serif;
+        transition:
+          opacity 0.4s,
+          transform 0.4s;
+        animation: pulse 2s infinite;
+      }
+
+      .env.open .gold {
+        opacity: 0;
+        transform: scale(0.4);
+        animation: none;
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          box-shadow:
+            0 3px 8px rgba(80, 55, 10, 0.45),
+            0 0 0 0 rgba(201, 160, 67, 0.5);
+        }
+        50% {
+          box-shadow:
+            0 3px 8px rgba(80, 55, 10, 0.45),
+            0 0 0 12px rgba(201, 160, 67, 0);
+        }
+      }
+
+      .hint {
+        margin-top: 34px;
+        font:
+          400 12px "Jost",
+          sans-serif;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+        color: var(--bg);
+      }
+
+      .to {
+        margin-bottom: 34px;
+        font-family: "Cormorant Garamond", serif;
+        font-style: italic;
+        font-size: 26px;
+        color: var(--bg);
+      }
+      /* -----------
+      ==============
+      = */
+
+      /* Guestbook */
+      .guestbook {
+        margin-top: 38px;
+        padding: 26px 18px;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        box-shadow: 0 7px 30px rgba(29, 28, 27, 0.22);
+        text-align: center;
+      }
+      .guestbook h2 {
+        color: var(--bg);
+        margin-bottom: 8px;
+      }
+      .guestbook-intro {
+        color: var(--bg);
+        font-size: 14px;
+        margin: 0 0 18px;
+      }
+      .guestbook-form {
+        display: grid;
+        gap: 12px;
+      }
+      .guestbook-input,
+      .guestbook-message {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 12px 14px;
+        background: #faf4e6;
+        color: #4d161c;
+        font:
+          400 15px "Jost",
+          sans-serif;
+        outline: none;
+        text-align: start;
+      }
+      .guestbook-message {
+        min-height: 105px;
+        resize: vertical;
+      }
+      .guestbook-input:focus,
+      .guestbook-message:focus {
+        border-color: var(--gold1);
+        box-shadow: 0 0 0 2px rgba(243, 217, 139, 0.2);
+      }
+      .guestbook-submit {
+        border: 0;
+        cursor: pointer;
+        justify-self: center;
+        min-width: 150px;
+      }
+      .guestbook-submit:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+      .guestbook-status {
+        min-height: 24px;
+        color: var(--bg);
+        font-size: 13px;
+        margin: 4px 0 0;
+      }
+      .guestbook-list {
+        display: grid;
+        gap: 12px;
+        margin-top: 17px;
+        text-align: start;
+      }
+      .guestbook-item {
+        background: rgba(225, 211, 200, 0.1);
+        border: 1px solid rgba(220, 203, 159, 0.65);
+        border-radius: 13px;
+        padding: 13px 14px;
+        overflow-wrap: anywhere;
+      }
+      .guestbook-item-name {
+        color: var(--gold1);
+        font-family: "Cormorant Garamond", serif;
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0 0 4px;
+      }
+      .guestbook-item-message {
+        color: var(--bg);
+        white-space: pre-wrap;
+        margin: 0;
+        font-size: 14px;
+      }
+      .guestbook-empty {
+        color: var(--bg);
+        opacity: 0.85;
+        font-size: 14px;
+        margin: 0;
+      }
+      @media (max-width: 380px) {
+        .guestbook {
+          padding: 22px 14px;
+        }
+      }
+      /* ----------------
+      ================
+      ========== */
+      .vid_mus {
+        position: absolute;
+        top: 0%;
+        opacity: 0;
+      }
+      /* Music Button */
+      .music-btn {
+        position: fixed;
+        bottom: calc(22px + env(safe-area-inset-bottom, 0px));
+        right: 20px;
+        z-index: 9999;
+
+        width: 48px;
+        height: 48px;
+
+        border: 1px solid var(--gold2);
+        border-radius: 50%;
+
+        background: var(--card);
+        color: var(--gold1);
+
+        font-size: 23px;
+        font-weight: bold;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        cursor: pointer;
+
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+
+        transition: 0.3s ease;
+      }
+
+      .music-btn:hover {
+        transform: scale(1.08);
+      }
+
+      .music-btn:active {
+        transform: scale(0.95);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pat"></div>
+
+    <div id="intro">
+      <div class="to">You are invited</div>
+      <div class="env" id="env">
+        <div class="back"></div>
+
+        <div class="left-door"></div>
+        <div class="right-door"></div>
+
+        <button class="gold" id="seal" aria-label="Open invitation">
+          K&amp;M
+        </button>
+      </div>
+      <div class="hint">Tap the seal to open</div>
+      <img src="" alt="" />
+    </div>
+
+    <div class="wrap">
+      <section class="car">
+        <h2>The Date</h2>
+        <div class="big">Sunday, 31 January 2027</div>
+        <div class="sm">Guests arrive at 7:00 PM</div>
+        <div class="cd">
+          <div><b id="d">0</b><i>Days</i></div>
+          <div><b id="h">0</b><i>Hours</i></div>
+          <div><b id="m">0</b><i>Mins</i></div>
+          <div><b id="s">0</b><i>Secs</i></div>
+        </div>
+      </section>
+
+      <section class="hero">
+        <div class="eyebrow">With hearts full of love</div>
+        <h1>Kirollos<em>&amp;</em>Marina</h1>
+        <div class="eyebrow">are getting engaged</div>
+        <p class="quote">
+          “Two hearts, one beautiful love story.<br />
+          And so, our forever begins... ♡”
+        </p>
+        <p class="lead">
+          A new chapter begins, filled with love, hope, and endless dreams.<br />
+          We would love to have you by our side as we celebrate this beautiful
+          beginning.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2 class="place">The Place</h2>
+        <div class="big2">The Lumira hall</div>
+        <!-- <div class="sm">Lumira hall </div> -->
+        <a
+          class="btn"
+          id="map"
+          href="https://maps.app.goo.gl/Dp3tC3QCs6vVGXkdA?g_st=iw"
+          target="_blank"
+          rel="noopener"
+          >View on map</a
+        ><br />
+        <button class="btn alt" id="copy" type="button">Copy map link</button>
+        <div class="sm2" id="cmsg" style="margin-top: 8px"></div>
+      </section>
+
+      <section class="guestbook" aria-labelledby="guestbook-title">
+        <h2 id="guestbook-title">Leave Your Wishes</h2>
+        <p class="guestbook-intro">
+          Share a lovely message with Kirollos &amp; Marina ♡
+        </p>
+
+        <div class="admin-tools">
+          <button class="btn alt admin-toggle" id="adminToggle" type="button">
+            Admin Login
+          </button>
+          <form class="admin-login" id="adminLoginForm" hidden>
+            <input
+              class="guestbook-input"
+              id="adminEmail"
+              type="email"
+              autocomplete="username"
+              placeholder="Admin email"
+              required
+            />
+            <input
+              class="guestbook-input"
+              id="adminPassword"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Password"
+              required
+            />
+            <button
+              class="btn guestbook-submit"
+              id="adminLoginButton"
+              type="submit"
+            >
+              Sign in
+            </button>
+            <p
+              class="guestbook-status"
+              id="adminStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <div class="admin-session" id="adminSession" hidden>
+            <span class="admin-label">Admin mode</span>
+            <button class="btn alt" id="adminLogout" type="button">
+              Log out
+            </button>
+          </div>
+        </div>
+
+        <form class="guestbook-form" id="guestbookForm">
+          <input
+            class="guestbook-input"
+            id="guestName"
+            name="name"
+            type="text"
+            maxlength="40"
+            placeholder="Your name"
+            autocomplete="name"
+            required
+          />
+          <textarea
+            class="guestbook-message"
+            id="guestMessage"
+            name="message"
+            maxlength="500"
+            placeholder="Write your congratulations..."
+            required
+          ></textarea>
+          <button
+            class="btn guestbook-submit"
+            id="guestbookSubmit"
+            type="submit"
+          >
+            Send wishes
+          </button>
+          <p
+            class="guestbook-status"
+            id="guestbookStatus"
+            role="status"
+            aria-live="polite"
+          ></p>
+        </form>
+
+        <div class="guestbook-list" id="guestbookList" aria-live="polite">
+          <p class="guestbook-empty">Loading wishes...</p>
+        </div>
+      </section>
+
+      <section>
+        <audio
+          class="vid_mus"
+          id="bgMusic"
+          controls
+          loop
+          width="300px"
+          height="300px"
+        >
+          <source src="mus/Videoshow_K-R.mp4" />
+        </audio>
+        <!-- Music Button -->
+        <button
+          id="musicBtn"
+          class="music-btn"
+          type="button"
+          aria-label="Pause music"
+        >
+          <span id="musicIcon">Ⅱ</span>
+        </button>
+      </section>
+
+      <footer>With love, Kirollos &amp; Marina</footer>
+    </div>
+
+    <script>
+      (function () {
+        var target = new Date("2027-01-31T19:00:00"),
+          D = document.getElementById("d"),
+          H = document.getElementById("h"),
+          M = document.getElementById("m"),
+          S = document.getElementById("s");
+        function tick() {
+          var s = Math.floor(Math.max(0, target - new Date()) / 1000);
+          D.textContent = Math.floor(s / 86400);
+          H.textContent = Math.floor((s % 86400) / 3600);
+          M.textContent = Math.floor((s % 3600) / 60);
+          S.textContent = s % 60;
+        }
+        tick();
+        setInterval(tick, 1000);
+
+        var ML = "https://maps.app.goo.gl/Dp3tC3QCs6vVGXkdA?g_st=iw";
+        document.getElementById("copy").addEventListener("click", function () {
+          var m = document.getElementById("cmsg");
+          function ok() {
+            m.textContent = ML;
+          }
+          function no() {
+            m.textContent =
+              "Link copied — paste it in your browser or Maps app.";
+          }
+          try {
+            navigator.clipboard.writeText(ML).then(ok, no);
+          } catch (e) {
+            no();
+          }
+        });
+        document.getElementById("seal").addEventListener("click", function () {
+          document.getElementById("env").classList.add("open");
+          setTimeout(function () {
+            document.getElementById("intro").classList.add("gone");
+          }, 1100);
+        });
+      })();
+
+      // -----------
+      // ------
+      // -----
+      // --
+    </script>
+
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+      import {
+        getFirestore,
+        collection,
+        addDoc,
+        onSnapshot,
+        serverTimestamp,
+        doc,
+        updateDoc,
+        deleteDoc,
+      } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+      import {
+        getAuth,
+        signInWithEmailAndPassword,
+        onAuthStateChanged,
+        signOut,
+      } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyDyLXV3ZCI0zI5HV2HTWOk-CrjTrKZ6Q8Q",
+        authDomain: "kiro-marina-invitaion.firebaseapp.com",
+        projectId: "kiro-marina-invitaion",
+        storageBucket: "kiro-marina-invitaion.firebasestorage.app",
+        messagingSenderId: "912948903559",
+        appId: "1:912948903559:web:ea26766895b6e525cf8222",
+      };
+
+      const ADMIN_EMAIL = "kiro&marina@fire.com";
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app, "default");
+      const auth = getAuth(app);
+
+      const form = document.getElementById("guestbookForm");
+      const nameInput = document.getElementById("guestName");
+      const messageInput = document.getElementById("guestMessage");
+      const submitButton = document.getElementById("guestbookSubmit");
+      const status = document.getElementById("guestbookStatus");
+      const list = document.getElementById("guestbookList");
+      const adminToggle = document.getElementById("adminToggle");
+      const adminLoginForm = document.getElementById("adminLoginForm");
+      const adminEmail = document.getElementById("adminEmail");
+      const adminPassword = document.getElementById("adminPassword");
+      const adminStatus = document.getElementById("adminStatus");
+      const adminSession = document.getElementById("adminSession");
+      const adminLogout = document.getElementById("adminLogout");
+      let isAdmin = false;
+
+      adminToggle.addEventListener("click", () => {
+        adminLoginForm.hidden = !adminLoginForm.hidden;
+        adminStatus.textContent = "";
+      });
+
+      adminLoginForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const email = adminEmail.value.trim();
+        if (email.toLowerCase() !== ADMIN_EMAIL.toLowerCase()) {
+          adminStatus.textContent =
+            "This email is not authorized for admin access.";
+          return;
+        }
+        const loginButton = document.getElementById("adminLoginButton");
+        loginButton.disabled = true;
+        adminStatus.textContent = "Signing in...";
+        try {
+          await signInWithEmailAndPassword(auth, email, adminPassword.value);
+          adminPassword.value = "";
+          adminStatus.textContent = "";
+          adminLoginForm.hidden = true;
+        } catch (error) {
+          console.error("Admin sign-in error:", error);
+          adminStatus.textContent =
+            error.code === "auth/invalid-credential"
+              ? "Incorrect email or password."
+              : "Couldn't sign in. Check that Email/Password is enabled and the admin account exists.";
+        } finally {
+          loginButton.disabled = false;
+        }
+      });
+
+      adminLogout.addEventListener("click", async () => {
+        try {
+          await signOut(auth);
+        } catch (error) {
+          console.error("Admin sign-out error:", error);
+        }
+      });
+
+      onAuthStateChanged(auth, (user) => {
+        isAdmin =
+          !!user &&
+          (user.email || "").toLowerCase() === ADMIN_EMAIL.toLowerCase();
+        adminToggle.hidden = isAdmin;
+        adminLoginForm.hidden = true;
+        adminSession.hidden = !isAdmin;
+        if (!isAdmin && user) signOut(auth).catch(console.error);
+        renderCurrentAdminState();
+      });
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const name = nameInput.value.trim();
+        const message = messageInput.value.trim();
+        if (!name || !message) {
+          status.textContent = "Please enter your name and message.";
+          return;
+        }
+        if (name.length > 40 || message.length > 500) {
+          status.textContent = "Name or message is too long.";
+          return;
+        }
+        submitButton.disabled = true;
+        status.textContent = "Sending your wish...";
+        try {
+          await addDoc(collection(db, "guestbook"), {
+            name,
+            message,
+            createdAt: serverTimestamp(),
+          });
+          form.reset();
+          status.textContent = "Your wish has been saved. Thank you! ♡";
+        } catch (error) {
+          console.error("Guestbook send error:", error);
+          status.textContent = "Couldn't save your wish. Please try again.";
+        } finally {
+          submitButton.disabled = false;
+        }
+      });
+
+      let latestWishes = [];
+      onSnapshot(
+        collection(db, "guestbook"),
+        (snapshot) => {
+          latestWishes = snapshot.docs.map((item) => ({
+            id: item.id,
+            ...item.data(),
+          }));
+          latestWishes.sort(
+            (a, b) =>
+              (b.createdAt?.toMillis?.() ?? 0) -
+              (a.createdAt?.toMillis?.() ?? 0),
+          );
+          renderWishes();
+        },
+        (error) => {
+          console.error("Guestbook load error:", error);
+          list.replaceChildren();
+          const message = document.createElement("p");
+          message.className = "guestbook-empty";
+          message.textContent = "Wishes are temporarily unavailable.";
+          list.appendChild(message);
+        },
+      );
+
+      function renderCurrentAdminState() {
+        renderWishes();
+      }
+
+      function renderWishes() {
+        if (!list) return;
+        list.replaceChildren();
+        if (latestWishes.length === 0) {
+          const empty = document.createElement("p");
+          empty.className = "guestbook-empty";
+          empty.textContent = "Be the first to leave a wish ♡";
+          list.appendChild(empty);
+          return;
+        }
+        latestWishes.forEach((wish) => {
+          const item = document.createElement("article");
+          item.className = "guestbook-item";
+          const author = document.createElement("h3");
+          author.className = "guestbook-item-name";
+          author.textContent = wish.name || "Guest";
+          const text = document.createElement("p");
+          text.className = "guestbook-item-message";
+          text.textContent = wish.message || "";
+          item.append(author, text);
+          if (isAdmin) {
+            const actions = document.createElement("div");
+            actions.className = "admin-actions";
+            const edit = document.createElement("button");
+            edit.type = "button";
+            edit.textContent = "Edit";
+            edit.addEventListener("click", () => editWish(wish));
+            const remove = document.createElement("button");
+            remove.type = "button";
+            remove.className = "delete-wish";
+            remove.textContent = "Delete";
+            remove.addEventListener("click", () => removeWish(wish));
+            actions.append(edit, remove);
+            item.appendChild(actions);
+          }
+          list.appendChild(item);
+        });
+      }
+
+      async function editWish(wish) {
+        const newName = prompt("Edit guest name:", wish.name || "");
+        if (newName === null) return;
+        const newMessage = prompt("Edit message:", wish.message || "");
+        if (newMessage === null) return;
+        const name = newName.trim(),
+          message = newMessage.trim();
+        if (!name || !message || name.length > 40 || message.length > 500) {
+          alert("Name and message are required (max 40 and 500 characters).");
+          return;
+        }
+        try {
+          await updateDoc(doc(db, "guestbook", wish.id), { name, message });
+        } catch (error) {
+          console.error("Edit wish error:", error);
+          alert("Couldn't update this message.");
+        }
+      }
+
+      async function removeWish(wish) {
+        if (!confirm(`Delete the message from ${wish.name || "this guest"}?`))
+          return;
+        try {
+          await deleteDoc(doc(db, "guestbook", wish.id));
+        } catch (error) {
+          console.error("Delete wish error:", error);
+          alert("Couldn't delete this message.");
+        }
+      }
+    </script>
+    <script>
+      const bgMusic = document.getElementById("bgMusic");
+      const musicBtn = document.getElementById("musicBtn");
+      const musicIcon = document.getElementById("musicIcon");
+
+      // Update music icon
+      function updateMusicIcon() {
+        if (bgMusic.paused) {
+          musicIcon.textContent = "▶";
+          musicBtn.setAttribute("aria-label", "Play music");
+        } else {
+          musicIcon.textContent = "Ⅱ";
+          musicBtn.setAttribute("aria-label", "Pause music");
+        }
+      }
+
+      // Try autoplay when page opens
+      window.addEventListener("load", function () {
+        bgMusic.play().catch(function (error) {
+          console.log("Autoplay was blocked by the browser.");
+        });
+      });
+
+      // Play / Pause button
+      musicBtn.addEventListener("click", function () {
+        if (bgMusic.paused) {
+          bgMusic.play().catch(function (error) {
+            console.log("Couldn't play music:", error);
+          });
+        } else {
+          bgMusic.pause();
+        }
+      });
+
+      // Play music when opening the envelope
+      document.getElementById("seal").addEventListener("click", function () {
+        if (bgMusic.paused) {
+          bgMusic.play().catch(function (error) {
+            console.log("Couldn't play music:", error);
+          });
+        }
+      });
+
+      // Update icon automatically
+      bgMusic.addEventListener("play", updateMusicIcon);
+      bgMusic.addEventListener("pause", updateMusicIcon);
+
+      updateMusicIcon();
+    </script>
+  </body>
+</html>
