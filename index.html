@@ -284,11 +284,12 @@
         color: #ffd6d6;
       }
       @media (max-width: 600px) {
-        #intro {
-          background-position: bottom;
-          background-size: auto 100%;
-          background-color: #4d161c;
-        }
+          #intro {
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-color: #4d161c;
+    }
       }
 
       #intro.gone {
@@ -531,9 +532,8 @@
       }
       /* Music Button */
       .music-btn {
-         position: absolute;
-        bottom: calc(2%);
-        left: 75%;
+         display: block;
+        margin: 5px auto;
         z-index: 9999;
 
         width: 48px;
@@ -731,6 +731,8 @@
           <source src="mus/Videoshow_K-R.mp3" />
         </audio>
         <!-- Music Button -->
+      </section>
+      <footer>With love, Kirollos &amp; Marina</footer>
         <button
           id="musicBtn"
           class="music-btn"
@@ -739,9 +741,6 @@
         >
           <span id="musicIcon">Ⅱ</span>
         </button>
-      </section>
-
-      <footer>With love, Kirollos &amp; Marina</footer>
     </div>
 
     <script>
