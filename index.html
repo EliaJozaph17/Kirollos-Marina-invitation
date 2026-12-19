@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light only" />
     <meta
       name="viewport"
-      content="width=device-width, initial-scale=1, viewport-fit=cover"
+      content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover"
     />
     <title>Kirollos &amp; Marina — Engagement</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -220,31 +220,37 @@
 
       /* envelope */
 
-      #intro {
-       position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
+     #intro {
+  position: fixed;
+  inset: 0;
+
+  width: 100%;
   height: 100vh;
-  max-width: 100vw;
+  height: 100dvh;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  box-sizing: border-box;
   overflow: hidden;
-        z-index: 100;
 
-        background-image: url("https://images.unsplash.com/photo-1706192048459-77c9fc948ec5?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+  z-index: 100;
 
-        background-position: bottom;
-        background-size: cover;
-        background-repeat: no-repeat;
+  background-image: url("https://images.unsplash.com/photo-1706192048459-77c9fc948ec5?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
 
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
+  background-position: bottom;
+  background-size: cover;
+  background-repeat: no-repeat;
 
-        transition:
-          opacity 0.9s ease,
-          visibility 0.9s;
-      }
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    opacity 0.9s ease,
+    visibility 0.9s;
+}
 
       .admin-tools {
         margin: 0 auto 18px;
@@ -295,12 +301,15 @@
         border-color: #d78b8b;
         color: #ffd6d6;
       }
-      @media (max-width: 600px) {
-         #intro {
-    width: 100vw;
-    max-width: 100vw;
-    left: 0;
-    right: 0;
+     @media (max-width: 600px) {
+  #intro {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+
+    inset: 0;
+    max-width: none;
+
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
